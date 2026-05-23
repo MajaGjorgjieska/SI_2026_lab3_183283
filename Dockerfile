@@ -1,3 +1,2 @@
-FROM python:3.9-slim
-COPY app/ /app
-CMD ["python", "/app/main.py"]
+FROM nginx:alpine
+COPY index.html /usr/share/nginx/html/index.html
